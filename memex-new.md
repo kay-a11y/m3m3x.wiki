@@ -1,7 +1,7 @@
-* `memex new <slug> [--interactive|--folder <name>]`
+`memex new <slug> [--interactive|--folder <name>]`
 
-  * When interactive, **folder → categories → tags** exactly in that order.
-  * Date + title still auto-derived.
+* When interactive, **folder → categories → tags** exactly in that order.
+* Date + title still auto-derived.
 
 Example to create a new doc:
 
