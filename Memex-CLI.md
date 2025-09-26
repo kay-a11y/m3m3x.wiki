@@ -1,5 +1,3 @@
-# Memex CLI
-
 Markdown-first personal knowledge base - with YAML front matter, taxonomy, and Jekyll sync.  
 
 ## Quick Start
