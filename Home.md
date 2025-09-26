@@ -12,12 +12,19 @@ memex init
 
 ## Commands
 
+### Setup & housekeeping
 * [memex init](./memex-init) - Bootstrap config and taxonomy
-* [memex new](./memex-new) - Create new notes with front matter
-* [memex base2img](./memex-base2img) - Extract base64 images into assets
 * [memex clean](./memex-clean) - Normalize Unicode punctuation in Markdown
-* [memex taxa](./memex-taxa) - Manage categories and tags
 * [memex yfm](./memex-yfm) - Work with YAML front matter
+
+### Content creation  
+* [memex new](./memex-new) - Create new notes with front matter
+
+### Taxonomy
+* [memex taxa](./memex-taxa) - Manage categories and tags
+
+### Utils
+* [memex base2img](./memex-base2img) - Extract base64 images into assets
 
 ## Example Workflow
 
