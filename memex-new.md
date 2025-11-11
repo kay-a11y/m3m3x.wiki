@@ -82,6 +82,7 @@ $ memex new pi-cheat-sheet \
     --folder cheatsheets \
     --cats '["🤖 tech","cheatsheet"]' \
     --tags '["🖥️ CLI","🐧 Linux"]'
+
 $ memex new docs-help \
     --no-date \
     --folder linux/system \
