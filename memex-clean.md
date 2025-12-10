@@ -7,7 +7,15 @@ Normalize Unicode punctuation in Markdown files. Works on one file or many.
 memex clean README.md
 
 # Overwrite files in place
-memex clean docs/**/*.md -w
+memex clean docs/drafts/my-doc.md -w
+```
+
+**Batch clean exmaple**
+
+```bash
+for f in docs/drafts/*.md; do
+ memex clean "$f" -w 
+done
 ```
 
 **Effect**  
